@@ -16,3 +16,7 @@ ownership certification, trademark or endorsement is implied.
 
 Version 3.5 additionally grants MIT for the exact listed project restoration
 and transport software. Separate state assets are not relicensed as software.
+
+Version 3.6 adds MIT for the four Python members listed for
+`replay/flickr30k-scalar-replay.zip`. Scope and notices also travel inside the ZIP.
+The scalar records and other non-software material are not relicensed.
