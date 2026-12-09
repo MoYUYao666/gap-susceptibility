@@ -10,6 +10,10 @@ python -B verify_release.py
 Python 3.12; the check validates hashes and replays eight recorded result groups
 without training or model loading. See each group README for its scope.
 
+Version **v3.7** adds an [aggregate retrieval replay bundle](replay/retrieval-evaluation-replay.zip).
+Extract the bundle and follow its README. It does not reproduce original model
+inference or paired bootstrap intervals from aggregate counts alone.
+
 Version **v3.6** adds a [CPU scalar replay bundle](replay/flickr30k-scalar-replay.zip).
 Extract the ZIP into an empty directory, install its pinned NumPy and run
 `python -I -B review.py` there. No inference or training is performed.
