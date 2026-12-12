@@ -10,6 +10,8 @@ python -B verify_release.py
 Python 3.12; the check validates hashes and replays eight recorded result groups
 without training or model loading. See each group README for its scope.
 
+Version **v3.8** adds a [fixed-panel scoring example](replay/fixed-panel-scoring-example.zip) with scoring code and synthetic inputs.
+
 Version **v3.7** adds an [aggregate retrieval replay bundle](replay/retrieval-evaluation-replay.zip).
 Extract the bundle and follow its README. It does not reproduce original model
 inference or paired bootstrap intervals from aggregate counts alone.
