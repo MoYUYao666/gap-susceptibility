@@ -10,6 +10,11 @@ python -B verify_release.py
 Python 3.12; the check validates hashes and replays eight recorded result groups
 without training or model loading. See each group README for its scope.
 
+Version **v3.9** adds [peer voting in visual question answering](replay/peer-vote-replay.zip).
+Extract it separately and run `python -B Replay.py` in the extracted directory.
+The grouped replay uses Python 3.10+ and the standard library.
+See the [source credits](Release%20Notes%20v3.9.md) and the bundled README.
+
 Version **v3.8** adds a [fixed-panel scoring example](replay/fixed-panel-scoring-example.zip) with scoring code and synthetic inputs.
 
 Version **v3.7** adds an [aggregate retrieval replay bundle](replay/retrieval-evaluation-replay.zip).
